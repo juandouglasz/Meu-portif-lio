@@ -1,0 +1,126 @@
+
+* { margin: 0; padding: 0; text-decoration: none; box-sizing: border-box; }
+body { overflow-x: hidden; font-family: 'Montserrat', sans-serif; background-color: #0f0f0f; }
+
+/* tsParticles container */
+#tsparticles { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; }
+
+/* Header e conteúdo */
+.header {
+    position: relative;
+    z-index: 1;
+    min-height: 110vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.navbar {
+  position: fixed; /* fixa no topo da tela */
+  top: 0;
+  left: 0;
+  width: 95%; /* ocupa toda a largura */
+  display: flex;
+  
+  align-items: center; /* centraliza verticalmente */
+  padding: 10px 20px;
+  z-index: 10; /* garante que fique acima das partículas */
+}
+
+.saca {
+  padding-left: 4px;
+  position: relative;
+  left: 73pc;
+}
+
+
+.navbar nav a {
+  color: #ff0000;
+  text-decoration: none;
+  margin-left: 20px;
+  font-family: "Libertinus Sans", sans-serif;
+}
+
+.text { 
+    display: flex;
+     flex-direction: column; 
+     justify-content: center; 
+     align-items: center; 
+     text-align: center; 
+}
+
+.text h1 {
+    color: rgb(250, 204, 0);
+    font-size: 60px;
+    opacity: 0;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    position: relative;
+    bottom: 10px;
+}
+
+.text h1.animate-entrada {
+    animation: entrada 1s ease forwards;
+}
+
+@keyframes entrada {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.text p {
+    margin-top: 10px;
+    position: relative;
+    bottom: 15px;
+}
+
+#bnt1 {
+   display: inline-block;
+    padding: 10px 40px;
+    background-color: #535353a9;
+    color: #ffffff;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-right:42px;
+    font-size: 20px;
+    font-family: "Libertinus Sans", sans-serif;
+    text-decoration: none;
+
+    
+}
+
+#bnt2 {
+   display: inline-block;
+    padding: 10px 40px;
+    background-color: #535353a9;
+    color: #ffffff;
+    border-radius: 10px;
+    margin-top: 20px;
+    
+    font-size: 20px;
+    font-family: "Libertinus Sans", sans-serif;
+    text-decoration: none;
+
+    
+}
+
+
+
+/* GitHub info do tsParticles */
+.github {
+    font-family: Arial, Helvetica, sans-serif;
+    bottom: 10px;
+    right: 10px;
+    position: fixed;
+    border-radius: 10px;
+    background: #fff;
+    padding: 6px 12px;
+    border: 1px solid #000;
+    text-align: center;
+}
+.github img { vertical-align: middle; height: 30px; }
+.github #gh-project { font-size: 20px; padding-left: 5px; font-weight: bold; vertical-align: bottom; }
+.github a { color: #000000; line-height: 1.5; text-decoration: none; padding: 0.375rem 0.75rem; }
+</style>
